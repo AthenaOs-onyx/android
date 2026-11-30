@@ -10,6 +10,9 @@
           fetch="https://gitlab.com/"
           revision="seventeen" />
 
+  <!-- ZeroOne's own apps -->
+  <project path="packages/apps/ZeroOneHub" name="ZeroOne-OS/android_packages_apps_ZeroOneHub" remote="github" revision="refs/heads/zero-17" />
+
   <!-- Pixel GMS (PixelOS), inherited by vendor/lineage/config/zeroone.mk -->
   <project path="vendor/pixel/gms" name="PixelOS-AOSP/proprietary_vendor_pixel_gms-17" remote="gitlab" clone-depth="1" />
 </manifest>
