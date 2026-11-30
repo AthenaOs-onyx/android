@@ -30,8 +30,7 @@
 
   <!-- Pixel GMS (PixelOS), inherited by vendor/lineage/config/zeroone.mk -->
   <project path="vendor/pixel/gms" name="PixelOS-AOSP/proprietary_vendor_pixel_gms-17" remote="gitlab" clone-depth="1" />
-  <!-- Fonts, Pixel clock faces, sounds and ThemePicker -->
-  <project path="vendor/fontage" name="ZeroOne-OS/android_vendor_fontage" remote="github" revision="refs/heads/zero-17" />
+  <!-- Pixel clock faces, sounds and ThemePicker -->
   <project path="vendor/pixel/clocks" name="ZeroOne-OS/android_vendor_pixel_clocks" remote="github" revision="refs/heads/zero-17" />
   <project path="vendor/pixel/sounds" name="ZeroOne-OS/android_vendor_pixel_sounds" remote="github" revision="refs/heads/zero-17" />
   <project path="vendor/pixel/themepicker" name="ZeroOne-OS/android_vendor_pixel_themepicker" remote="github" revision="refs/heads/zero-17" />
