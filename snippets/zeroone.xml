@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 ZeroOne OS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- What ZeroOne OS adds to LineageOS's manifest (its own forks are in default.xml and
+     snippets/lineage.xml). -->
+<manifest>
+  <remote name="gitlab"
+          fetch="https://gitlab.com/"
+          revision="seventeen" />
+
+  <!-- Pixel GMS (PixelOS), inherited by vendor/lineage/config/zeroone.mk -->
+  <project path="vendor/pixel/gms" name="PixelOS-AOSP/proprietary_vendor_pixel_gms-17" remote="gitlab" clone-depth="1" />
+</manifest>
