@@ -13,9 +13,6 @@
   <!-- ZeroOne's own apps -->
   <project path="packages/apps/ZeroOneHub" name="ZeroOne-OS/android_packages_apps_ZeroOneHub" remote="github" revision="refs/heads/zero-17" />
 
-  <!-- Preference support library used by Settings -->
-  <project path="vendor/support" name="ZeroOne-OS/android_vendor_support" remote="github" revision="refs/heads/zero-17" />
-
   <!-- Apps from their original authors (cloned into ZeroOne-OS) -->
   <project path="packages/apps/LMOFreeform" name="ZeroOne-OS/android_packages_apps_LMOFreeform" remote="github" revision="refs/heads/zero-17" />
   <project path="packages/apps/LMOSystemUIClock" name="ZeroOne-OS/android_packages_apps_LMOSystemUIClock" remote="github" revision="refs/heads/zero-17" />
@@ -30,8 +27,4 @@
 
   <!-- Pixel GMS (PixelOS), inherited by vendor/lineage/config/zeroone.mk -->
   <project path="vendor/pixel/gms" name="PixelOS-AOSP/proprietary_vendor_pixel_gms-17" remote="gitlab" clone-depth="1" />
-  <!-- Pixel clock faces, sounds and ThemePicker -->
-  <project path="vendor/pixel/clocks" name="ZeroOne-OS/android_vendor_pixel_clocks" remote="github" revision="refs/heads/zero-17" />
-  <project path="vendor/pixel/sounds" name="ZeroOne-OS/android_vendor_pixel_sounds" remote="github" revision="refs/heads/zero-17" />
-  <project path="vendor/pixel/themepicker" name="ZeroOne-OS/android_vendor_pixel_themepicker" remote="github" revision="refs/heads/zero-17" />
 </manifest>
