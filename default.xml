@@ -33,7 +33,7 @@
   <project path="build/pesto" name="platform/build/pesto" groups="pdk" remote="aosp" />
   <project path="build/release" name="platform/build/release" groups="pdk,tradefed,sysui-studio" remote="aosp" />
   <project path="build/soong" name="ZeroOne-OS/android_build_soong" revision="refs/heads/zero-17" groups="pdk,tradefed,sysui-studio" />
-  <project path="art" name="LineageOS/android_art" groups="pdk" />
+  <project path="art" name="ZeroOne-OS/android_art" revision="refs/heads/zero-17" groups="pdk" />
   <project path="bionic" name="LineageOS/android_bionic" groups="pdk" />
   <project path="bootable/deprecated-ota" name="LineageOS/android_bootable_deprecated-ota" groups="pdk-cw,pdk-arsp-ag-sot,pdk-arsp-common" />
   <project path="bootable/recovery" name="ZeroOne-OS/android_bootable_recovery" revision="refs/heads/zero-17" groups="pdk" />
