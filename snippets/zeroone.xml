@@ -27,6 +27,8 @@
 
   <!-- Pixel GMS (PixelOS), inherited by vendor/lineage/config/zeroone.mk -->
   <project path="vendor/pixel/gms" name="PixelOS-AOSP/proprietary_vendor_pixel_gms-17" remote="gitlab" clone-depth="1" />
+  <!-- ReVanced (rootless bind-mounted patched YouTube & YouTube Music) -->
+  <project path="vendor/revanced" name="Pixelify-AOSP/vendor_revanced" remote="github" revision="17.2" clone-depth="1" />
   <!-- Libraries the ported SystemUI and Settings features use -->
   <project path="vendor/support" name="ZeroOne-OS/android_vendor_support" remote="github" revision="refs/heads/zero-17" />
   <project path="external/FadingEdgeLayout" name="ZeroOne-OS/android_external_FadingEdgeLayout" remote="github" revision="refs/heads/zero-17" />
