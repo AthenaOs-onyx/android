@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- What ATHENA adds on top of LineageOS / ZeroOne OS (its forks of existing
+     projects are switched in default.xml and snippets/*.xml). -->
+<manifest>
+  <project path="packages/apps/BypassCharging" name="AthenaOs-onyx/android_packages_apps_BypassCharging" remote="github" revision="refs/heads/athena-17" />
+  <project path="packages/apps/Pentas" name="AthenaOs-onyx/android_packages_apps_Pentas" remote="github" revision="refs/heads/athena-17" />
+  <project path="frameworks/libs/framefx" name="AthenaOs-onyx/android_frameworks_libs_framefx" remote="github" revision="refs/heads/athena-17" />
+</manifest>
