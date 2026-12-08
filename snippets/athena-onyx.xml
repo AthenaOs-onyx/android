@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- POCO F7 (onyx, SM8735): device tree, kernel, blobs and hardware repos
+     for `lunch lineage_onyx-...`. -->
+<manifest>
+  <!-- Device tree (LineageOS, lineage_onyx) -->
+  <project path="device/xiaomi/onyx" name="alexssandro56/android_device_xiaomi_onyx-" remote="github" revision="refs/heads/lineage-24.0" />
+
+  <!-- Kernel (TARGET_KERNEL_SOURCE / TARGET_KERNEL_EXT_MODULE_ROOT in BoardConfig.mk) -->
+  <project path="kernel/xiaomi/onyx" name="alexssandro56/android_kernel_xiaomi_onyx" remote="github" revision="refs/heads/lineage-24.0" />
+  <project path="kernel/xiaomi/onyx-modules" name="alexssandro56/android_kernel_xiaomi_onyx-modules" remote="github" revision="refs/heads/lineage-24.0" />
+  <project path="kernel/xiaomi/onyx-devicetrees" name="alexssandro56/android_kernel_xiaomi_onyx-devicetrees" remote="github" revision="refs/heads/lineage-24.0" />
+
+  <!-- Proprietary blobs (onyx-vendor.mk, BoardConfigVendor.mk) -->
+  <project path="vendor/xiaomi/onyx" name="ZeroOne-OS/proprietary_vendor_xiaomi_onyx" remote="github" revision="refs/heads/zero-17" clone-depth="1" />
+
+  <!-- Xiaomi HALs used by the device tree -->
+  <project path="hardware/xiaomi" name="LineageOS/android_hardware_xiaomi" remote="github" revision="refs/heads/lineage-24.0" />
+</manifest>
